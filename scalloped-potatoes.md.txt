@@ -1,0 +1,32 @@
+# Scallop Potato Recipe
+A simple and delicious recipe for scallop potatoes.
+## Ingredients
+- 10 Medium Size **Russet** Potatoes
+- 6 Cups Grated Cheddar Cheese
+- 2 Yellow Onions
+- 10 Cloves of Garlic
+- 1 Cube of Butter
+- Olive Oil 
+- Chicken Broth *(optional)*
+## Instructions
+- Chop onion to desired size.
+- Dice garlic cloves.
+- Slice Potatoes.
+- Saute garlic and onions in a frying pan.
+- Steam potatoes.
+- Add a thick layer of olive oil to your casserole pan.
+- Add slices of butter on top of the oil.
+- Add 1 cup chicken broth or water.
+- Spread 1/3 of the potatoes across the casserole pan.
+- Spread 1/3 of the garlic and onions on top of the potatoes.
+- Add salt, pepper and other seasonings, if desired.
+- Add 1/3 of the grated cheese.
+- Layer your ingredients a second time.
+- Layer the ingredients a third time.
+    ```
+    Preheat oven to 425.
+    ```
+- Cover with a casserole lid or tin foil.
+- Bake at 425 for 20 minutes.
+- Remove cover.
+- Cook on broil for 5 minutes, or until desired browning.
